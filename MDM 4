@@ -1,1 +1,226 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reusable UI Components - Tailwind CSS</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-blue-100 via-cyan-100 to-indigo-200 min-h-screen">
+
+  <!-- ================= NAVBAR ================= -->
+
+  <nav class="bg-blue-600 text-white p-4">
+    <div class="max-w-6xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Chetan IT25015</h1>
+
+      <div class="space-x-6">
+        <a href="#" class="hover:text-yellow-300">Home</a>
+        <a href="#" class="hover:text-yellow-300">Services</a>
+        <a href="#" class="hover:text-yellow-300">Gallery</a>
+        <a href="#" class="hover:text-yellow-300">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HEADING ================= -->
+
+  <section class="text-center py-8">
+    <h2 class="text-3xl font-bold">Affordable laptops</h2>
+    <p class="text-gray-600">
+      Simple reusable cards using Tailwind CSS
+    </p>
+  </section>
+
+  <!-- ================= CARD SECTION ================= -->
+
+  <section class="max-w-6xl mx-auto px-5">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <!-- Card 1 -->
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+
+        <img
+          src="dells.webp"
+          alt="Laptop"
+          class="w-full h-48 object-cover"
+        >
+
+        <div class="p-5">
+
+          <h3 class="text-xl font-bold mb-2">
+             DELL
+          </h3>
+
+          <p class="text-gray-600 mb-4">
+            Dell Latitude 5310 2-in-1 Laptop | Intel Core i7 10th Gen | 13.3 Inch Full HD (FHD) 360° Touch Display | DDR4 RAM | SSD | Windows 11 Pro | MS Office | Wi-Fi | 1 Year Warranty | Refurbished
+Regular priceRs. 42,999.00
+
+          </p>
+
+          <button class="bg-gradient-to-r from-blue-500 via-cyan-500 to-teal-500 text-white font-bold px-6 py-3 rounded-lg shadow-lg hover:from-blue-600 hover:via-cyan-600 hover:to-teal-600 hover:scale-110 hover:shadow-2xl transition-all duration-500">
+            EXPLORE
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+
+        <img
+          src="asusa.webp"
+          alt="laptop"
+          class="w-full h-48 object-cover"
+        >
+
+        <div class="p-5">
+
+          <h3 class="text-xl font-bold mb-2">
+            ASUS
+          </h3>
+
+          <p class="text-gray-600 mb-4">
+            ASUS Vivobook 15 Intel Core i5 12th Gen 1235U - (8 GB/512 GB SSD
+43%
+69,990
+₹39,990
+          </p>
+
+          <button class="bg-gradient-to-r from-green-500 via-lime-500 to-emerald-600 text-white font-bold px-6 py-3 rounded-full shadow-md hover:from-green-600 hover:via-lime-600 hover:to-emerald-700 hover:-translate-y-1 hover:rotate-2 hover:shadow-xl transition-all duration-700">
+            EXPLORE
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+
+        <img
+        src="acers.webp"
+          alt="laptop"
+          class="w-full h-48 object-cover"
+        >
+
+        <div class="p-5">
+
+          <h3 class="text-xl font-bold mb-2">
+            ACER 
+          </h3>
+
+          <p class="text-gray-600 mb-4">
+            Acer, Intel Core Celeron N4500, Windows 11 Home, 15.6" (36.92 cm) display, 8 GB RAM, 128 GB SSD, Pure Silver, A325-45, 1.5 Kg Thin and light Laptop, Bundled with the Infinity Learn NEET Capsule Course
+
+          </p>
+
+          <button class="bg-gradient-to-r from-purple-600 via-pink-500 to-rose-500 text-white font-bold px-6 py-3 rounded-xl shadow-lg hover:from-purple-700 hover:via-pink-600 hover:to-rose-600 hover:scale-105 hover:animate-pulse hover:shadow-2xl transition-all duration-1000">
+            Explore
+          </button>
+
+        </div>
+      </div>
+      <!-- Card 4-->
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+
+        <img
+          src="acer aspire3.webp"
+          alt="laptop"
+          class="w-full h-48 object-cover"
+        >
+
+        <div class="p-5">
+
+          <h3 class="text-xl font-bold mb-2">
+           ACER ASPIRE 3
+          </h3>
+
+          <p class="text-gray-600 mb-4">
+            Acer Aspire 3 Intel Celeron Dual Core N4500 - (12 GB/512 GB SSD/W...more
+24%
+32,999
+₹24,990
+
+
+          <button class="bg-gradient-to-r from-green-500 via-lime-500 to-emerald-600 text-white font-bold px-6 py-3 rounded-full shadow-md hover:from-green-600 hover:via-lime-600 hover:to-emerald-700 hover:-translate-y-1 hover:rotate-2 hover:shadow-xl transition-all duration-700">
+            EXPLORE
+          </button>
+
+        </div>
+      </div>
+      <!-- Card 5 -->
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+
+        <img
+          src="lenovos.webp"
+          alt="lenovo"
+          class="w-full h-48 object-cover"
+        >
+
+        <div class="p-5">
+
+          <h3 class="text-xl font-bold mb-2">
+            LENOVO
+          </h3>
+
+          <p class="text-gray-600 mb-4">
+            Lenovo IdeaPad Slim 3 Intel Core i3 11th Gen - (8 GB/256 GB SSD/W...more
+29%
+49,190
+₹34,960
+
+          </p>
+
+          <button class="bg-gradient-to-r from-green-500 via-lime-500 to-emerald-600 text-white font-bold px-6 py-3 rounded-full shadow-md hover:from-green-600 hover:via-lime-600 hover:to-emerald-700 hover:-translate-y-1 hover:rotate-2 hover:shadow-xl transition-all duration-700">
+            EXPLORE
+          </button>
+
+        </div>
+      </div>
+      <!-- Card 6-->
+
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+
+        <img
+          src="hps.avif"
+          alt="laptop"
+          class="w-full h-48 object-cover"
+        >
+
+        <div class="p-5">
+
+          <h3 class="text-xl font-bold mb-2">
+            HP
+          </h3>
+
+          <p class="text-gray-600 mb-4">
+            HP Intel Celeron Dual Core N4500 - (8 GB/512 GB SSD/Windows 11 Home) 14s-dq3149TU / 14s-dq3141TU Thin and Light Laptop (14 Inch, Jet Black, 1.46 Kg, With MS Office)
+₹31,933
+
+          </p>
+
+          <button class="bg-gradient-to-r from-green-500 via-lime-500 to-emerald-600 text-white font-bold px-6 py-3 rounded-full shadow-md hover:from-green-600 hover:via-lime-600 hover:to-emerald-700 hover:-translate-y-1 hover:rotate-2 hover:shadow-xl transition-all duration-700">
+            EXPLORE
+          </button>
+
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+ 
+</section>
+
+</body>
+</html>
